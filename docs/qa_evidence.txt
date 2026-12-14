@@ -1,0 +1,12 @@
+Q: Which subscriptions do I have?
+6 subscription merchant(s) were identified: iCloud, Netflix, Fitness Gym, NetEase Cloud Music, Tencent Video, iQiyi. Their observed charges total CNY 583.00 (regular-price portion CNY 455.00). This is a candidate list, not a cancellation instruction.
+
+Q: Show me duplicate charges.
+Possible duplicate charge(s): Netflix on 2026-11-04 for CNY 25.00.
+
+Q: Why was iCloud charged more?
+iCloud: 3 charge(s), CNY 264.00 in total. The regular amount is CNY 68.00. Confidence: High (recurring + keyword). Review item(s): Amount change on 2026-11-20 (CNY 128.00).
+
+Q: What is the total spend?
+This statement contains 24 transactions. Total spending is CNY 1,387.50; 6 subscription merchant(s) account for CNY 583.00 in observed charges.
+
