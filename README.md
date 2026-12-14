@@ -8,6 +8,10 @@ BS00288 & BS10025 Agentic AI Group Project · Shenzhen Technology University
 
 **Repository:** https://github.com/yunyunyunyunsuan/billguard-agent
 
+**Live demo:** [https://billguard-agent-fvzr3wikzew5jib9xvotkx.streamlit.app/](https://billguard-agent-fvzr3wikzew5jib9xvotkx.streamlit.app/)
+
+**Demo with the sample preloaded:** [https://billguard-agent-fvzr3wikzew5jib9xvotkx.streamlit.app/?demo=1](https://billguard-agent-fvzr3wikzew5jib9xvotkx.streamlit.app/?demo=1)
+
 ## What it is
 
 BillGuard reads a personal bank or card statement in CSV format, identifies subscription candidates and unusual charges, and returns an evidence-backed report. It is a code-based agent with deterministic review tools; the optional local LLM only explains verified findings and never creates them.
